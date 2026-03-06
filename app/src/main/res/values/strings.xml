@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">StarBucks UI Compose</string>
+    <string name="our_way_of_loving_you_back">Our way of loving\nyou back</string>
+    <string name="search">Search</string>
+    <string name="popular">Popular</string>
+    <string name="see_all">See All</string>
+    <string name="chocolate_frappuccino">Chocolate Frappuccino</string>
+    <string name="_20_00">$20.00</string>
+    <string name="add_to_bag">Add to bag</string>
+    <string name="ceffee">Ceffee</string>
+    <string name="_4_5">4.5</string>
+    <string name="lorem_ipsum_is_simply_dummy_text_of_the_printing_and_typesetting_industry_lorem_ipsum_has_been_the_industry_s_standard_dummy_text_ever_since_the_1500s">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s</string>
+</resources>
